@@ -20,5 +20,7 @@ This presupposes that you correctly installed the Android SDK and set up your `$
 
 examples of commands to use:
 `.tables`
+
 `.help`
+
 `.schema tablename`
