@@ -1,5 +1,10 @@
-**Android Developer Guides**
+**About Akvo Flow app** 
+* [About the app] (https://github.com/akvo/akvo-flow-mobile/blob/master/README.md)
+* [Roadmap] (https://trello.com/b/3GEROsfG/akvo-products-roadmap)
+* [Planning] (https://waffle.io/akvo/akvo-flow)
+* [Release Notes] (https://github.com/akvo/akvo-flow-mobile/blob/master/RELEASE_NOTES.md)
 
+**Android Developer Guides**
 
 * [Android emulator setup] (https://github.com/akvo/akvo-flow/wiki/Android-Emulator-Setup)
 * [Running setup for Android Studio] (https://github.com/akvo/akvo-flow-mobile/wiki/Running-and-debugging-the-app-with-Android-studio)
