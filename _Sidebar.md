@@ -2,7 +2,7 @@
 * [About the app] (https://github.com/akvo/akvo-flow-mobile/blob/master/README.md)
 * [Roadmap] (https://trello.com/b/3GEROsfG/akvo-products-roadmap)
 * [Planning] (https://waffle.io/akvo/akvo-flow)
-* [Release Notes] (https://github.com/akvo/akvo-flow-mobile/blob/master/RELEASE_NOTES.md)
+* [Release Notes] (https://github.com/akvo/akvo-flow-mobile/releases)
 
 **Android Developer Guides**
 
