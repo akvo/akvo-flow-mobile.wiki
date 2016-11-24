@@ -21,4 +21,4 @@ We want to make it easy for Akvo Flow users and contributors to get it touch wit
 - [Status page] (http://status.akvo.org/)
 - Twitter @AkvoFLOW
 - Email support@akvoflow.org
-- [GitHub issues] (https://github.com/akvo/akvo-flow/issues)
+- [GitHub issues] (https://github.com/akvo/akvo-flow-mobile/issues)
