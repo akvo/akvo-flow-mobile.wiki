@@ -1,6 +1,6 @@
 # Welcome to the akvo-flow-mobile wiki!
 
-Most of the documentation is located at the [akvo-flow repo wiki](https://github.com/akvo/akvo-flow/wiki). You can start with reading the [README] (https://github.com/akvo/akvo-flow-mobile/blob/develop/README.md) and information about the development of the Akvo Flow app can be found in our [Release notes] (https://github.com/akvo/akvo-flow-mobile/blob/develop/RELEASE_NOTES.md)
+Most of the documentation is located at the [akvo-flow repo wiki](https://github.com/akvo/akvo-flow/wiki). You can start with reading the [README] (https://github.com/akvo/akvo-flow-mobile/blob/develop/README.md) and information about the development of the Akvo Flow app can be found in our [Release notes] (https://github.com/akvo/akvo-flow-mobile/releases)
 
 # About Akvo Flow
 A data collection and monitoring tool that works anywhere. Using a smarthphone and an online workspace, Akvo Flow makes it simple to gather reliable geographically referenced data that can be used straight away.
