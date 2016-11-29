@@ -11,4 +11,4 @@
 * [Device Database Browsing] (https://github.com/akvo/akvo-flow-mobile/wiki/Export-device-sqlite-database-and-browse-it-on-your-computer-using-command-line)
 * [Unit Tests] (https://github.com/akvo/akvo-flow-mobile/wiki/Unit-Tests)
 
-* [Regression Tests] (https://github.com/akvo/akvo-flow-mobile/wiki/Basic-Regression-Testing-Flow-app)
+* [Regression Tests] (https://github.com/akvo/akvo-flow/wiki/Basic-Regression-Testing#app)
