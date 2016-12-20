@@ -6,4 +6,4 @@ https://www.charlesproxy.com/download/
 2. Configure: Proxy -> Proxy Settings
 Just like on this image:
 
-[Imgur](http://i.imgur.com/uWAmgTT.png)
+![Imgur](http://i.imgur.com/uWAmgTT.png)
