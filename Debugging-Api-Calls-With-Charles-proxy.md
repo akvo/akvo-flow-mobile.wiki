@@ -19,4 +19,4 @@ Just like on this image:
 5. Run and enjoy 
    `emulator -netdelay none -netspeed full -avd <emulator> -http-proxy http://<your_local_ip>:8888`
 
-Example: `emulator -netdelay none -netspeed full -avd Nexus_5X_API_25_x86 -http-proxy http://192.168.1.100:8888`
+   Example: `emulator -netdelay none -netspeed full -avd Nexus_5X_API_25_x86 -http-proxy http://192.168.1.100:8888`
