@@ -6,4 +6,4 @@ https://www.charlesproxy.com/download/
 2. Configure: Proxy -> Proxy Settings
 Just like on this image:
 
-![Proxy settings](http://imgur.com/KpokJF0)
+![Proxy settings](http://imgur.com/2GZr7)
