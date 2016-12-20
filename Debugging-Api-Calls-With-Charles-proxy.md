@@ -8,8 +8,7 @@ Just like on this image:
 
 ![Imgur](http://i.imgur.com/uWAmgTT.png)
 
-
-2. Configure: Proxy -> SSL Proxying Settings
+3. Configure: Proxy -> SSL Proxying Settings
 Just like on this image:
 
 ![Imgur](http://i.imgur.com/FIp7qPv.png)
