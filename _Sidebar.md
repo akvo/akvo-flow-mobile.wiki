@@ -12,3 +12,4 @@
 * [Unit Tests] (https://github.com/akvo/akvo-flow-mobile/wiki/Unit-Tests)
 
 * [Regression Tests] (https://github.com/akvo/akvo-flow/wiki/Basic-Regression-Testing#app)
+* [Generate Release Notes] (https://github.com/akvo/akvo-flow-mobile/wiki/How-to-generate-release-notes-for-the-app-with-the-script)
