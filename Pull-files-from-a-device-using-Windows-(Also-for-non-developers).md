@@ -2,18 +2,29 @@
 
 Go to Settings / About phone and press 7 times the Build Number entry
 
+![Imgur](http://i.imgur.com/i1kYdOx.png)
+![Imgur](http://i.imgur.com/sIUA2MV.png)
+
 You should see a message "You are a developer now".
+
+![Imgur](http://i.imgur.com/dxcNc77.png)
 
 Now go to developer options and find "Enable USB Debugging" and check it.
 
-You can see some screenshots here of how it looks:
-http://www.howtogeek.com/129728/how-to-access-the-developer-options-menu-and-enable-usb-debugging-on-android-4.2/
+![Imgur](http://i.imgur.com/y1MwaY9.png)
+![Imgur](http://i.imgur.com/7lQA5mr.png)
+
+Photo credits to [howtogeek](http://www.howtogeek.com/129728/how-to-access-the-developer-options-menu-and-enable-usb-debugging-on-android-4.2/)
 
 
 **2) Download the Android SDK platform tools for your PC**
 
 Go to this url https://developer.android.com/studio/releases/platform-tools.html#download
 and download the SDK platform tools for Windows (if you have windows or chose the one for your OS)
+
+![Imgur](http://i.imgur.com/fwUK84Q.jpg)
+
+
 Save it in a known place, for example in the Computer/Downloads folder
 Once download complete, extract the zip archive.
 You should now have a folder `platform-tools-latest-windows` and inside `platform-tools`
@@ -22,7 +33,6 @@ You should now have a folder `platform-tools-latest-windows` and inside `platfor
 **3) Connect your phone to the computer via usb** 
 
 If you see a popup asking you to chose how to use USB, select Transfer files or MTP
-
 
 **4) Go to the folder `platform-tools-latest-windows/platform-tools`**
 
@@ -40,6 +50,8 @@ In the command window type
 `adb shell`
 
 You may see a popup entitled “Allow USB Debugging?” on your phone. Check the “Always allow from this computer” box and tap OK.
+
+![Imgur](http://i.imgur.com/OPrpQ2L.png)
 
 Type 
 
