@@ -42,6 +42,7 @@ Hold Shift and right-click inside the folder. Choose "Open Command Window Here".
 
 You should see the black command window popup.
 
+![Imgur](http://i.imgur.com/E722VdG.jpg)
 
 **5) Download files from the phone to your computer**
 
@@ -49,7 +50,9 @@ In the command window type
 
 `adb shell`
 
-You may see a popup entitled “Allow USB Debugging?” on your phone. Check the “Always allow from this computer” box and tap OK.
+![Imgur](http://i.imgur.com/5wXxDvr.jpg)
+
+You may see a popup entitled “Allow USB Debugging?” on your **phone**. Check the "Always allow from this computer" box and tap OK.
 
 ![Imgur](http://i.imgur.com/OPrpQ2L.png)
 
@@ -60,5 +63,8 @@ Type
 you should see 
 `/sdcard/akvoflow/data: x files pulled ....` in the command window and inside the `platform-tools` folder you now have your data folder with the media and files 
 
+![Imgur](http://i.imgur.com/hb1YJO8.jpg)
+
 If you see:
 `adb: error: remote object "/sdcard/akvoflow/data' does not exist` it means your data is missing.
+![Imgur](http://i.imgur.com/4RGlbcc.jpg)
