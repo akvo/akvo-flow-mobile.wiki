@@ -8,7 +8,8 @@
 
 * [Android emulator setup] (https://github.com/akvo/akvo-flow/wiki/Android-Emulator-Setup)
 * [Device Database Browsing] (https://github.com/akvo/akvo-flow-mobile/wiki/Export-device-sqlite-database-and-browse-it-on-your-computer-using-command-line)
-* [Unit Tests] (https://github.com/akvo/akvo-flow-mobile/wiki/Unit-Tests)
-
-* [Regression Tests] (https://github.com/akvo/akvo-flow/wiki/Basic-Regression-Testing#app)
 * [Generate Release Notes] (https://github.com/akvo/akvo-flow-mobile/wiki/How-to-generate-release-notes-for-the-app-with-the-script)
+
+**Tests**
+* [Unit Tests] (https://github.com/akvo/akvo-flow-mobile/wiki/Unit-Tests)
+* [Regression Tests] (https://github.com/akvo/akvo-flow/wiki/Basic-Regression-Testing#app)
