@@ -6,7 +6,7 @@ export FLOW_SERVER_CONFIG=FULL_PATH_TO/akvo-flow-server-config
 export FLOW_S3_ACCESS_KEY=[get the AWS access key]
 export FLOW_S3_SECRET_KEY=[get the AWS secret key]
 ```
-* deploy
+* Deploy
 ```sh
 cd akvo-flow-mobile
 git checkout master
