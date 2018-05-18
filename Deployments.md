@@ -12,4 +12,4 @@ cd akvo-flow-mobile
 util/upload-apk/script/flow-releases.sh akvoflow-xx
 ```
 The instance can also be omitted and in this case the script will deploy to all instances.
-For more info see [README](https://github.com/akvo/akvo-flow-mobile/blob/develop/util/upload-apk/README.md)
+For more info see [README](https://github.com/akvo/akvo-flow-mobile/blob/develop/util/upload-apk/README.md).
