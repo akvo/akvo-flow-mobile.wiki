@@ -9,6 +9,7 @@ export FLOW_S3_SECRET_KEY=[get the AWS secret key]
 * deploy
 ```sh
 cd akvo-flow-mobile
+git checkout master
 util/upload-apk/script/flow-releases.sh akvoflow-xx
 ```
 The instance can also be omitted and in this case the script will deploy to all instances.
