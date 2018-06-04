@@ -2,6 +2,7 @@ This presupposes that you correctly installed the Android SDK have set up your `
 
 * Tested on nexus 6 with android 7.0 and it works
 * Tested on sony experia with android 2.3 and it did not work.
+* Only works if app is installed in debug mode
 
 `adb shell`
 
