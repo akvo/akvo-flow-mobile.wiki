@@ -1,6 +1,6 @@
-Regression testing instructions can be found [here](https://github.com/akvo/akvo-flow/wiki/Basic-Regression-Testing#app)
+Regression testing instructions can be found [here](https://github.com/akvo/akvo-flow/wiki/Basic-Regression-Testing#app).
 
-In order to test the app we use the [Fabric beta app](https://fabric.io/akvo/android/apps/org.akvo.flow/beta/releases/latest)
+In order to test the app we use the [Fabric beta app].(https://fabric.io/akvo/android/apps/org.akvo.flow/beta/releases/latest)
 
 If you are going to test the app, please indicate your email (the one assigned to your test device) using this [link](https://betas.to/jxKuUWBP).
 Once you receive the email, just follow the instructions to download the beta app. For following releases you will be notified of new versions via the beta app.
