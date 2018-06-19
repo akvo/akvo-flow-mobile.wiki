@@ -12,4 +12,4 @@
 
 **Tests**
 * [Unit Tests](https://github.com/akvo/akvo-flow-mobile/wiki/Unit-Tests)
-* [Regression Tests](https://github.com/akvo/akvo-flow/wiki/Basic-Regression-Testing#app)
+* [Regression Tests](https://github.com/akvo/akvo-flow-mobile/wiki/Testing-the-flow-app)
