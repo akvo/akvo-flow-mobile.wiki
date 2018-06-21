@@ -8,7 +8,7 @@ You need to have the chrome or opera browsers installed and enabled (at least on
 
 If you are going to test the app, please indicate your email (the one assigned to your test device) using this [link](https://betas.to/jxKuUWBP). By providing an akvo email you will be automatically added to the testers group. If you are not going to use your akvo email on test devices, send me your email and I will add you.
 Once you receive the email, just follow the instructions to download the beta app.
-Here is how the mail looks like:
+Here is how the email looks like:
 
 
 For following releases you will be notified of new versions via the beta app.
