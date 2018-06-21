@@ -10,6 +10,13 @@ If you are going to test the app, please indicate your email (the one assigned t
 Once you receive the email, just follow the instructions to download the beta app.
 Here is how the email looks like:
 
+<img src="https://user-images.githubusercontent.com/923280/41706310-c77b81c8-753b-11e8-83ac-31d755d99e88.png" width="200">
+
+Select "let me in" and install the beta app. If you get a message "open the email on your device" try with another browser. You may have to enable "Unknown sources" in the preferences.
+
+Once you have the app installed here is what you will see:
+
+<img src="https://user-images.githubusercontent.com/923280/41706320-d0c7910e-753b-11e8-946d-e874387eff89.JPEG" width="200"> <img src="https://user-images.githubusercontent.com/923280/41706316-cd7b149e-753b-11e8-8f19-6492e3cddce9.JPEG" width="200">
 
 For following releases you will be notified of new versions via the beta app.
 There is a slack channel called "flow-android-builds" which displays information about app builds and if a new version has been uploaded.
