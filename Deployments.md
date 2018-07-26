@@ -1,4 +1,4 @@
-##Local machine
+## Local machine
 * Setup environment variables:
 ```sh
 export FLOW_MOBILE=FULL_PATH_TO/akvo-flow-mobile
