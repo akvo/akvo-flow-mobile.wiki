@@ -1,4 +1,5 @@
 ## Local machine
+* Update the `app/gradle.properties` with the correct release key info
 * Setup environment variables:
 
 ```sh
