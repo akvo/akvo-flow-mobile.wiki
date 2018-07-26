@@ -17,7 +17,7 @@ The instance can also be omitted and in this case the script will deploy to all 
 For more info see [README](https://github.com/akvo/akvo-flow-mobile/blob/develop/util/upload-apk/README.md).
 
 ## Travis
-
+Go to https://travis-ci.org/akvo/akvo-flow-mobile/ -> More options -> Trigger builds
 params
 script: ./travis/deploy_release.sh akvoflow-uat1
 before_script: echo 'before_script skipped'
