@@ -9,6 +9,7 @@
 * [Android emulator setup](https://github.com/akvo/akvo-flow/wiki/Android-Emulator-Setup)
 * [Device Database Browsing](https://github.com/akvo/akvo-flow-mobile/wiki/Export-device-sqlite-database-and-browse-it-on-your-computer-using-command-line)
 * [Generate Release Notes](https://github.com/akvo/akvo-flow-mobile/wiki/How-to-generate-release-notes-for-the-app-with-the-script)
+* [Deployments](https://github.com/akvo/akvo-flow-mobile/wiki/Deployments)
 
 **Tests**
 * [Unit Tests](https://github.com/akvo/akvo-flow-mobile/wiki/Unit-Tests)
