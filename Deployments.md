@@ -1,5 +1,15 @@
 ## Local machine
-* Update the `app/gradle.properties` with the correct release key info
+* Configuration:
+
+Update the `app/gradle.properties` with the correct release key info.
+
+Add `app/sentry.properties` with the following settings:
+```sh
+defaults.project=flow-android
+defaults.org=akvo-foundation
+auth.token=[get your token]
+```
+
 * Setup environment variables:
 
 ```sh
