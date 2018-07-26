@@ -12,5 +12,5 @@ cd akvo-flow-mobile
 git checkout master
 util/upload-apk/script/flow-releases.sh akvoflow-xx
 ```
-The instance can also be omitted and in this case the script will deploy to all instances.
+The instance can also be omitted and in this case the script will deploy to all instances and you can pass a list of instances in the form "akvoflow-xx akvoflow-yy".
 For more info see [README](https://github.com/akvo/akvo-flow-mobile/blob/develop/util/upload-apk/README.md).
