@@ -28,7 +28,9 @@ For more info see [README](https://github.com/akvo/akvo-flow-mobile/blob/develop
 
 ## Travis
 Go to https://travis-ci.org/akvo/akvo-flow-mobile/ -> More options -> Trigger builds
-params
+1) Select a branch
+2) Enter the instructions below into CUSTOM CONFIG:
+
 ```sh
 script: ./travis/deploy_release.sh akvoflow-uat1
 before_script: echo 'before_script skipped'
