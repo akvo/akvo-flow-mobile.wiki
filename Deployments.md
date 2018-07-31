@@ -1,7 +1,7 @@
 ## Local machine
 * Configuration:
 
-Update the `app/gradle.properties` with the correct release key info. See https://github.com/akvo/akvo-flow-mobile/blob/develop/app/gradle.properties.template for an example. Get all the fields from the vault.
+Update the `app/gradle.properties` with the correct release key info. See https://github.com/akvo/akvo-flow-mobile/blob/develop/app/gradle.properties.template for an example. Get all the fields from the vault, selecting the android tag.
 
 Add `app/sentry.properties` with the following settings:
 ```sh
