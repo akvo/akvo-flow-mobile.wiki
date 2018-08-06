@@ -1,4 +1,8 @@
 ## Local machine
+* Requirements:
+Clone the repo.
+Have the Android SDK setup, follow the instructions [in this section](https://github.com/akvo/akvo-flow-mobile#getting-started)
+
 * Configuration:
 
 Update the `app/gradle.properties` with the correct release key info. See https://github.com/akvo/akvo-flow-mobile/blob/develop/app/gradle.properties.template for an example. Get all the fields from the vault, selecting the android tag.
