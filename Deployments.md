@@ -37,7 +37,15 @@ Here is how to release to all instances version 2.5.2 with the date 06/08/2018:
 ```
 util/upload-apk/script/flow-releases.sh |& tee /home/valeria/akvo-flow-mobile-deployment-2.5.2-06-08-2018.log
 ```
-Once the deploy finishes
+Once the deploy finishes, you need to check the log file for errors. Here is how to do it:
+Open the log file and count the number of "generating apk version"
+Count the number of "New APK version successfully stored in GAE for instance"
+if both numbers match, you are all set. Otherwise scan the file for "Error ". You may find for example
+"Error updating APK version in GAE for akvoflow-xx". Go to the instances log spreadsheet and make sure that instance is disabled. If not disabled you need to retry deploying to that instance
+```
+util/upload-apk/script/flow-releases.sh akvoflow-xx
+```
+
 ## Travis
 Go to https://travis-ci.org/akvo/akvo-flow-mobile/ -> More options -> Trigger builds
 1) Select a branch
