@@ -7,7 +7,7 @@ Have the Android SDK setup, follow the instructions [in this section](https://gi
 
 Update the `app/gradle.properties` with the correct release key info. See https://github.com/akvo/akvo-flow-mobile/blob/develop/app/gradle.properties.template for an example. Get all the fields from the vault, selecting the android tag.
 
-Add `app/sentry.properties` with the following settings:
+Add `sentry.properties` at the root of the project with the following settings:
 ```sh
 defaults.project=flow-android
 defaults.org=akvo-foundation
