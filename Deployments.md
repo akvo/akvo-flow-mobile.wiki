@@ -1,9 +1,9 @@
 ## Local machine
-* Requirements:
+### Requirements:
 Clone the repo.
 Have the Android SDK setup, follow the instructions [in this section](https://github.com/akvo/akvo-flow-mobile#getting-started)
 
-* Configuration:
+### Configuration:
 
 Update the `app/gradle.properties` with the correct release key info. See https://github.com/akvo/akvo-flow-mobile/blob/develop/app/gradle.properties.template for an example. Get all the fields from the vault, selecting the android tag.
 
@@ -14,14 +14,15 @@ defaults.org=akvo-foundation
 auth.token=[get your token]
 ```
 
-* Setup environment variables:
+### Setup environment variables:
 
 ```sh
 export FLOW_SERVER_CONFIG=FULL_PATH_TO/akvo-flow-server-config
 export FLOW_S3_ACCESS_KEY=[get the AWS access key]
 export FLOW_S3_SECRET_KEY=[get the AWS secret key]
 ```
-* Deploy
+
+### Deploy
 ```sh
 cd akvo-flow-mobile
 git checkout master
@@ -30,7 +31,7 @@ util/upload-apk/script/flow-releases.sh akvoflow-xx
 The instance can also be omitted and in this case the script will deploy to all instances or you can pass a list of instances in the form "akvoflow-xx akvoflow-yy".
 For more info see [README](https://github.com/akvo/akvo-flow-mobile/blob/develop/util/upload-apk/README.md).
 
-* Deploy a release
+### Deploy a release
 
 Once tagged and the release notes created, checkout master branch.
 
