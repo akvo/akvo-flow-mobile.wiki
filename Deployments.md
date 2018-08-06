@@ -31,6 +31,7 @@ The instance can also be omitted and in this case the script will deploy to all 
 For more info see [README](https://github.com/akvo/akvo-flow-mobile/blob/develop/util/upload-apk/README.md).
 
 * Deploy a release
+
 Once tagged and the release notes created, checkout master branch.
 
 Here is how to release to all instances version 2.5.2 with the date 06/08/2018:
