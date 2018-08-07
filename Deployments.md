@@ -34,10 +34,21 @@ The instance can also be omitted and in this case the script will deploy to all 
 For more info see [README](https://github.com/akvo/akvo-flow-mobile/blob/develop/util/upload-apk/README.md).
 
 ### Deploy a release
+#### Release notes
+Create an issue for release notes, then [follow these instructions](https://github.com/akvo/akvo-flow-mobile/wiki/Automated-app-release-notes) to add release note to the release branch. Commit and Push.
+#### Tagging
+Tag the release with your GPG key. Here is an example for linux:
+```sh
+git tag -s v2.5.2 -m "Akvo Flow app v2.5.2 - Haptic Hazel"
+```
+Push the tag
+#### Merge
+Merge with master with --no--ff  flag, then merge master into develop
 
-Once tagged and the release notes created, checkout master branch.
+#### Release
+Draft a release on github selecting the created tag and copying the release notes section
 
-Here is how to release to all instances version 2.5.2 with the date 06/08/2018:
+Release to all instances for exmaple version 2.5.2 with the date 06/08/2018:
 ```
 util/upload-apk/script/flow-releases.sh |& tee /home/valeria/akvo-flow-mobile-deployment-2.5.2-06-08-2018.log
 ```
