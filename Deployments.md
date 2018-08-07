@@ -54,7 +54,7 @@ git tag -s v2.5.2 -m "Akvo Flow app v2.5.2 - Haptic Hazel"
 ```
 Push the tag
 #### Merge
-Merge with master with --no--ff  flag, then merge master into develop
+Merge with master with `--no--ff`  flag, then merge master into develop
 
 #### Release
 Draft a release on github selecting the created tag and copying the release notes section
