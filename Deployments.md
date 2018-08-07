@@ -14,7 +14,7 @@ defaults.org=akvo-foundation
 auth.token=[get your token]
 ```
 
-In order to get an auth token from sentry you need an account, once you have it, [go here](https://sentry.io/settings/account/api/auth-tokens/)
+In order to get an auth token from sentry you need an account, once you have it, [go here](https://sentry.io/settings/account/api/auth-tokens/) to create a token, leave the pre-selected permissions.
 
 ### Setup environment variables:
 
