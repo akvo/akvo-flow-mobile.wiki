@@ -62,6 +62,7 @@ util/upload-apk/script/flow-releases.sh akvoflow-xx
 ```
 Repeat the same until all enabled instances are successfully deployed
 ## Travis
+It would probably be too slow to release lots of instances this way as builds on travis are slower.
 Go to https://travis-ci.org/akvo/akvo-flow-mobile/ -> More options -> Trigger builds
 1) Select a branch
 2) Enter the instructions below into CUSTOM CONFIG:
