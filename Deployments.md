@@ -19,11 +19,12 @@ In order to get an auth token from sentry you need an account, once you have it,
 ### Optimize gradle
 Add `gradle.properties` at the root of the project.
 This is the content of my file and speeds up the builds by 50% from the default settings:
+```
 org.gradle.jvmargs=-Xmx2048m
 org.gradle.daemon=true
 org.gradle.parallel=true
 org.gradle.configureondemand=true
-org.gradle.caching=true```
+org.gradle.caching=true
 ```
 
 ### Setup environment variables:
