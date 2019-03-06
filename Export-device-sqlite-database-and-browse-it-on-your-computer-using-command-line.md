@@ -1,24 +1,11 @@
 This presupposes that you correctly installed the Android SDK have set up your `$PATH` and `sqlite3` installed.
 
-* Tested on nexus 6 with android 7.0 and it works
-* Tested on sony experia with android 2.3 and it did not work.
-* Only works if app is installed in debug mode
+Tested Android 9 use the command:
 
-`adb shell`
+`adb -d shell 'run-as org.akvo.flow cat /data/data/org.akvo.flow/databases/surveydata' > surveydata`
 
-`run-as org.akvo.flow`
 
-`chmod 777 databases`
-
-`chmod 777 databases/surveydata`
-
-`exit`
-
-`cp /data/data/org.akvo.flow/databases/surveydata /sdcard`
-
-`exit`
-
-`adb pull /sdcard/surveydata`
+will save surveydata to your current folder
 
 `sqlite3 surveydata`
 
