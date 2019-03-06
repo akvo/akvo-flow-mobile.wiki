@@ -1,6 +1,6 @@
 This presupposes that you correctly installed the Android SDK have set up your `$PATH` and `sqlite3` installed.
 
-Tested Android 9 use the command:
+Tested on Android 9 use the command:
 
 `adb -d shell 'run-as org.akvo.flow cat /data/data/org.akvo.flow/databases/surveydata' > surveydata`
 
