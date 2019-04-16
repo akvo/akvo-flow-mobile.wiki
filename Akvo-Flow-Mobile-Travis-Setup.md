@@ -16,7 +16,7 @@ Most commands are pretty straight forward but more explaining is needed about th
     This is the release keystore.
 * `app/gradle.properties`
 
-    The paths for the the keystore, see here as an example: https://github.com/akvo/akvo-flow-mobile/blob/develop/app/gradle.properties.template
+    The paths for the the keystore, [here as an example](https://github.com/akvo/akvo-flow-mobile/blob/develop/app/gradle.properties.template)
 * `akvoflowapp-firebase-adminsdk-48ycx-c664041e03.json`
 
     This file can be obtained from the Firebase console.
