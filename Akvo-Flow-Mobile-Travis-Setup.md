@@ -1,7 +1,7 @@
 The Travis commands can be found in: 
 https://github.com/akvo/akvo-flow-mobile/blob/develop/.travis.yml
 
-Most commands are pretty straight forward but more explaining is needed about the `build_config.enc`. This file contains:
+Most commands are pretty straight forward but more explaining is needed about the `build_config.enc`. Encrypted zip archive contains:
 * `app/survey.properties`
 
     Right now this is the survey.properties file from uat1 dashboard.
@@ -20,3 +20,5 @@ Most commands are pretty straight forward but more explaining is needed about th
 * `akvoflowapp-firebase-adminsdk-48ycx-c664041e03.json`
 
     This file can be obtained from the Firebase console.
+
+If you need to add more files or modify them, you will have to create a new file and follow the instructions from Travis [here](https://docs.travis-ci.com/user/encrypting-files/#encrypting-multiple-files). 
