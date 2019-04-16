@@ -1,0 +1,16 @@
+The Travis commands can be found in: 
+https://github.com/akvo/akvo-flow-mobile/blob/develop/.travis.yml
+
+Most commands are pretty straight forward but more explaining is needed about the `build_config.enc`. This file contains:
+* app/survey.properties
+    Right now this is the survey.properties file from uat1 dashboard.
+* sentry.properties
+    Contains the sentry keys and setup and can be obtained in their website.
+* .env.default
+    Contains the values for SLACK_URL and CRASHLYTICS_API_TOKEN
+* app/fieldsurvey-release.keystore
+    This is the release keystore.
+* app/gradle.properties
+    The paths for the the keystore, see here as an example: https://github.com/akvo/akvo-flow-mobile/blob/develop/app/gradle.properties.template
+* akvoflowapp-firebase-adminsdk-48ycx-c664041e03.json
+    This file can be obtained from the firebase project
