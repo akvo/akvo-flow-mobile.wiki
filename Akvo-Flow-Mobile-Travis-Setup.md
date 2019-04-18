@@ -19,6 +19,6 @@ Most commands are pretty straight forward but more explaining is needed about th
     The paths for the the keystore, [here is an example](https://github.com/akvo/akvo-flow-mobile/blob/develop/app/gradle.properties.template).
 * `akvoflowapp-firebase-adminsdk-48ycx-c664041e03.json`
 
-    This file can be obtained from the Firebase console.
+    This file can be obtained from our vault.
 
 If you need to add more files or modify them, you will have to create a new file and follow the instructions from Travis [here](https://docs.travis-ci.com/user/encrypting-files/#encrypting-multiple-files). Most of the keys and the keystore can be found in our usual password vault.
