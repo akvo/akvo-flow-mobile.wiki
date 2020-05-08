@@ -7,15 +7,6 @@ Have the Android SDK setup, follow the instructions [in this section](https://gi
 
 Update the `app/gradle.properties` with the correct release key info. See https://github.com/akvo/akvo-flow-mobile/blob/develop/app/gradle.properties.template for an example. Get all the fields from the vault, selecting the android tag.
 
-Add `sentry.properties` at the root of the project with the following settings:
-```sh
-defaults.project=flow-android
-defaults.org=akvo-foundation
-auth.token=[get your token]
-```
-
-In order to get an auth token from sentry you need an account, once you have it, [go here](https://sentry.io/settings/account/api/auth-tokens/) to create a token, leave the pre-selected permissions.
-
 ### Optimize gradle
 Add `gradle.properties` at the root of the project.
 This is the content of my file and speeds up the builds by 50% from the default settings:
@@ -72,21 +63,7 @@ if both numbers match, you are all set. Otherwise scan the file for "Error ". Yo
 util/upload-apk/script/flow-releases.sh akvoflow-xx
 ```
 Repeat the same until all enabled instances are successfully deployed
-## Travis
-There are 2 ways to do this:
-### Option 1
+## Deploy instances without installing the Android SDK with Bitrise
 Use this script:
-https://gist.github.com/valllllll2000/a4aecfb76f2edf8153514a41a9a1cdd7
-follow the instructions in the script comments.
-
-### Option 2
-It would probably be too slow to release lots of instances this way as builds on travis are slower.
-Go to https://travis-ci.org/akvo/akvo-flow-mobile/ -> More options -> Trigger builds
-1) Select a branch
-2) Enter the instructions below into CUSTOM CONFIG:
-
-```sh
-script: ./travis/deploy_release.sh akvoflow-uat1
-before_script: echo 'before_script skipped'
-after_success: echo 'after_success skipped'
-```
+https://gist.github.com/valllllll2000/9b7430263dd63608ed3a47f5758674d5
+setup INSTANCE to the instance name you want to deploy (ex: akvoflow-145)
