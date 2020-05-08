@@ -66,4 +66,4 @@ Repeat the same until all enabled instances are successfully deployed
 ## Deploy instances without installing the Android SDK with Bitrise
 Use this script:
 https://gist.github.com/valllllll2000/9b7430263dd63608ed3a47f5758674d5
-setup INSTANCE to the instance name you want to deploy (ex: akvoflow-145)
+setup INSTANCE to the instance name you want to deploy (ex: akvoflow-145) and setup the environment vars by getting the keys from the vault
