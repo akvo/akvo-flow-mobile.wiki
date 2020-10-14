@@ -1,6 +1,5 @@
 **About Akvo Flow app** 
 * [Home](https://github.com/akvo/akvo-flow-mobile/wiki)
-* [Roadmap](https://app.productplan.com/p/1vITLiNZkRWNCIiBI51KFQesKxnwe3TB)
 * [Release Notes](https://github.com/akvo/akvo-flow-mobile/releases)
 
 **Developer Guides**
